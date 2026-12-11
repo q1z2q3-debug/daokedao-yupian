@@ -223,7 +223,34 @@ def f011():
     return ''.join(s) + '</svg>'
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011}
+def f012():
+    s = [svg_open(), head('土部之象　地之吐生物')]
+    s.append(L(130, 220, 470, 220, 5, INK))
+    s.append(L(300, 220, 300, 130, 4, ZHE))
+    s.append(T(320, 190, '吐生', 12, FADE))
+    s.append(T(300, 250, '土', 30, ZHE, bold=True))
+    s.append(L(120, 280, 560, 280, 1, LINE))
+    s.append(T(340, 306, '土者，非地之块之谓，乃地之吐生物之谓。', 12, INK))
+    s.append(T(340, 334, '故土部三百五十六字，皆言「生」「载」「封」「平」之事。', 11, ZHE))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f013():
+    s = [svg_open(), head('垚部之象　三土为垚')]
+    for i in range(3):
+        y = 270 - i * 50
+        s.append('<ellipse cx="240" cy="%s" rx="70" ry="14" fill="none" stroke="%s" stroke-width="2"/>' % (y, INK))
+    s.append(T(240, 300, '三土相累，其高曰垚', 12, FADE))
+    s.append(T(430, 180, '垚', 34, ZHE, bold=True))
+    s.append(T(430, 220, '土高也', 12, FADE))
+    s.append(L(120, 330, 560, 330, 1, LINE))
+    s.append(T(340, 356, '高而具德则为堯：善行德义曰堯。', 12, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013}
 
 
 def build(n):
