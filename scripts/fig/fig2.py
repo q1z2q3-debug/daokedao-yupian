@@ -162,7 +162,68 @@ def f007():
     return ''.join(s) + '</svg>'
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007}
+def f008():
+    s = [svg_open(), head('三部之象　三画天地人')]
+    for i, (y, lab) in enumerate([(120, '天'), (200, '地'), (280, '人')]):
+        s.append(L(180, y, 500, y, 4, INK))
+        s.append(T(150, y + 6, lab, 13, FADE))
+    s.append(T(560, 150, '三', 30, ZHE, bold=True))
+    s.append(T(380, 74, '三画既备，参通之者王', 13, INK))
+    s.append(L(120, 330, 560, 330, 1, LINE))
+    s.append(T(340, 356, '道生一，一生二，二生三，三生万物。', 12, FADE))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f009():
+    s = [svg_open(), head('王部之象　一贯三为王')]
+    s.append(L(240, 120, 240, 300, 5, INK))
+    s.append(L(240, 166, 460, 166, 4, INK))
+    s.append(L(240, 254, 460, 254, 4, INK))
+    s.append(T(150, 160, '天', 12, FADE))
+    s.append(T(150, 250, '地', 12, FADE))
+    s.append(T(150, 310, '人', 12, FADE))
+    s.append(T(500, 200, '王', 34, ZHE, bold=True))
+    s.append(L(120, 330, 560, 330, 1, LINE))
+    s.append(T(340, 358, '三画而运其中谓之王：参通天地人者，王也。', 12, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f010():
+    s = [svg_open(), head('玉部之象　君子比德於玉')]
+    s.append(T(140, 130, '玉', 60, INK, bold=True))
+    s.append(C(140, 96, 0, ZHE))
+    de = ['仁：温润而泽', '知：缜密以粟', '义：廉而不刿', '礼：垂之如队', '乐：叩之清越', '忠：瑕不揜瑜', '信：孚筠旁达']
+    for i, d in enumerate(de):
+        s.append(T(300, 80 + i * 34, d, 12, INK if i % 2 == 0 else ZHE, anchor='start'))
+    s.append(L(290, 60, 290, 320, 1, LINE))
+    s.append(T(560, 140, '五德', 16, FADE))
+    s.append(T(560, 170, '七德', 16, FADE))
+    s.append(T(560, 206, '九德', 16, FADE))
+    s.append(T(560, 240, '皆以玉', 12, FADE))
+    s.append(T(560, 262, '为比', 12, FADE))
+    s.append(T(400, 360, '石之美者有五德——玉部二百七十七字，皆自此德出。', 11, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f011():
+    s = [svg_open(), head('玨部之象　二玉为一玨')]
+    s.append(R(150, 130, 70, 70, INK, 1))
+    s.append(T(185, 176, '玉', 20, INK))
+    s.append(R(250, 130, 70, 70, INK, 1))
+    s.append(T(285, 176, '玉', 20, INK))
+    s.append(T(360, 175, '＝', 26, FADE))
+    s.append(T(430, 175, '玨', 40, ZHE, bold=True))
+    s.append(L(120, 260, 560, 260, 1, LINE))
+    s.append(T(340, 292, '二玉为一玨，或作㲄；分瑞玉则曰班。', 12, INK))
+    s.append(T(340, 322, '底本部题作「與」，所训乃玨——刻本源楷相混，记而不改。', 11, ZHE))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011}
 
 
 def build(n):
