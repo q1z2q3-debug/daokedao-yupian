@@ -3,7 +3,7 @@
 
 用法: python3 scripts/advance.py <no> <title> <char> <vol> <cname> <changelog正文>
 """
-import json, os, re, subprocess, sys
+import json, os, re, subprocess, sys, datetime
 
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 no = int(sys.argv[1]); title = sys.argv[2]; ch = sys.argv[3]
@@ -39,7 +39,7 @@ open('VERSION', 'w').write(nv + '\n')
 
 # CHANGELOG
 s = open('CHANGELOG.md', encoding='utf-8').read()
-sec = '## v%s　%03d %s（2026-12-11）\n\n%s\n\n' % (nv, no, title, note)
+sec = '## v%s　%03d %s（%s）\n\n%s\n\n' % (nv, no, title, datetime.date.today().isoformat(), note)
 open('CHANGELOG.md', 'w', encoding='utf-8').write(sec + s)
 
 subprocess.run(['python3', 'scripts/build_site.py'], check=True, capture_output=True)
