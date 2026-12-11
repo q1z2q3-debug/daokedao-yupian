@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""构建《集韵》站点：book/k/*.md -> docs/k/NNN.html + 首页/叙/总目/待补。"""
+"""构建《玉篇》站点：book/k/*.md -> docs/k/NNN.html + 首页/叙/总目/待补。"""
 import json, os, re, html
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(ROOT, '..', 'book')
 DOCS = os.path.join(ROOT, '..', 'docs')
 K = os.path.join(DOCS, 'k')
-SITE = 'https://q1z2q3-debug.github.io/daokedao-jiyun'
+SITE = 'https://q1z2q3-debug.github.io/daokedao-yupian'
 VER = open(os.path.join(ROOT, '..', 'VERSION'), encoding='utf-8').read().strip()
 
 CSS = '''
@@ -108,65 +108,59 @@ def build_ke():
         body += tail_html
         foot = '%s　第 %d 课' % (c['title'], n)
         open(os.path.join(K, '%03d.html' % n), 'w', encoding='utf-8').write(
-            SHELL.format(title='第%03d课　%s ｜ 润泽说 道可道之集韵' % (n, c['title']),
-                         desc='润泽说 道可道之集韵 · 十卷二百六韵逐卷读',
+            SHELL.format(title='第%03d课　%s ｜ 润泽说 道可道之玉篇' % (n, c['title']),
+                         desc='润泽说 道可道之玉篇 · 三十卷五百四十二部逐部读',
                          canonical=SITE + '/k/%03d.html' % n, css=CSS_K, body=body, foot=foot))
         cnt += 1
     return cnt, chs
 
-JUAN = ('<h1>十卷总目</h1><div class="meta">宋 陈彭年等 撰　五卷　二百六韵　平上去入四声</div>'
-        '<p>集韵之骨在「以韵统字而总其说」：二百六韵分系十卷，平声五十七（卷一至卷四）、'
-        '上声五十五、去声六十、入声三十四。韵目仍广韵之旧，而字增至五万三千五百二十五，'
-        '训则悉本说文。一卷一课，一课一断语；韵目既定，逐韵开卷，一韵一课。</p><div class="toc">%s</div>')
+JUAN = ('<h1>三十卷总目</h1><div class="meta">梁 顾野王 撰　宋 陈彭年等 重修　三十卷　五百四十二部</div>'
+        '<p>玉篇之骨在「以部统字而部首有定体」：五百四十二部分系三十卷，卷一自「一」始，'
+        '卷二至卷四多承说文之次，卷五以下则随文附部、不纯以形相从。宋人广益，字增至二万二千余，'
+        '训本说文而兼收尔雅、广雅、郑玄、孔安国之说。导读三课，逐部五百四十二课；'
+        '一部一课，一课一断语，部首既定，逐部开卷。</p><div class="toc">%s</div>')
 
 def build_pages(cnt, chs):
     md = open(os.path.join(BOOK, '叙.md'), encoding='utf-8').read()
     open(os.path.join(DOCS, 'intro.html'), 'w', encoding='utf-8').write(
-        SHELL.format(title='叙 ｜ 润泽说 道可道之集韵', desc='五路之外，为什么读韵书',
+        SHELL.format(title='叙 ｜ 润泽说 道可道之玉篇', desc='五路之外，为什么读玉篇',
                      canonical=SITE + '/intro.html', css=CSS, body=md2html(md),
-                     foot='润泽说 道可道之集韵 · v' + VER))
-    items = load_n()
+                     foot='润泽说 道可道之玉篇 · v' + VER))
+    items = load_ch()
     rows = []
     for it in items:
         if os.path.exists(os.path.join(K, '%03d.html' % it['no'])):
             rows.append('<p><a href="k/%03d.html">第%03d课　%s　（主训「%s」）</a></p>'
-                        % (it['no'], it['no'], it['name'], it['char']))
+                        % (it['no'], it['no'], it['title'], it['char']))
         else:
-            rows.append('<p style="color:#7C6D5C">第%03d课　%s　（待补）</p>' % (it['no'], it['name']))
+            rows.append('<p style="color:#7C6D5C">第%03d课　%s　（待补）</p>' % (it['no'], it['title']))
     mulu = JUAN % ''.join(rows)
     open(os.path.join(DOCS, 'mulu.html'), 'w', encoding='utf-8').write(
-        SHELL.format(title='总目 ｜ 润泽说 道可道之集韵', desc='十卷二百六韵总目', canonical=SITE + '/mulu.html',
-                     css=CSS, body=mulu, foot='润泽说 道可道之集韵 · v' + VER))
-    pend = [it for it in items if not os.path.exists(os.path.join(K, '%03d.html' % it['no']))]
-    if not pend:
-        nd = len([it for it in items if it['no'] <= 7])
-        ny = len([it for it in items if it['no'] > 7])
-        dbody = ('<h1>待补</h1><div class="meta">導讀 %d／7 課　·　逐韵读本 %d／206 韵</div>'
-                 % (nd, ny) +
-                 '<p style="text-align:center;color:#7C6D5C">二百六韻逐韻落盤，雙圖與田字格隨課同出。</p>'
-                 '<p style="text-align:center;color:#7C6D5C">一韵一课，二百六韵依集韵原本次第，不跳韵、不并韵；'
-                 '平声四卷、上声二卷、去声二卷、入声二卷，逐卷开读。</p>')
-    else:
-        dbody = ('<h1>待补</h1><div class="meta">已落 %d 课／共 213 课</div><p>%s</p>'
-                 % (len(items) - len(pend), '、'.join(it['name'] for it in pend)))
+        SHELL.format(title='总目 ｜ 润泽说 道可道之玉篇', desc='三十卷五百四十二部总目', canonical=SITE + '/mulu.html',
+                     css=CSS, body=mulu, foot='润泽说 道可道之玉篇 · v' + VER))
+    landed = len([it for it in items if os.path.exists(os.path.join(K, '%03d.html' % it['no']))])
+    dbody = ('<h1>待补</h1><div class="meta">已落 %d 课／共 545 课</div>' % landed +
+             '<p style="text-align:center;color:#7C6D5C">五百四十二部逐部落盘，双图与田字格随课同出。</p>'
+             '<p style="text-align:center;color:#7C6D5C">一部一课，依宋本原次第，不跳部、不并部；'
+             '三十卷自卷一至卷三十，逐卷开读。</p>')
     open(os.path.join(DOCS, 'daihu.html'), 'w', encoding='utf-8').write(
-        SHELL.format(title='待补 ｜ 润泽说 道可道之集韵', desc='待补之课', canonical=SITE + '/daihu.html',
-                     css=CSS, body=dbody, foot='润泽说 道可道之集韵 · v' + VER))
+        SHELL.format(title='待补 ｜ 润泽说 道可道之玉篇', desc='待补之课', canonical=SITE + '/daihu.html',
+                     css=CSS, body=dbody, foot='润泽说 道可道之玉篇 · v' + VER))
     recent = ''.join('<p><a href="k/%03d.html">第%03d课　%s</a></p>' % (c['no'], c['no'], c['title'])
                      for c in chs if os.path.exists(os.path.join(K, '%03d.html' % c['no'])))
-    body = ('<h1>润泽说 道可道之集韵</h1>'
-            '<div class="meta">五卷 · 二百六韵 · 断语立骨 · v%s</div>'
+    body = ('<h1>润泽说 道可道之玉篇</h1>'
+            '<div class="meta">三十卷 · 五百四十二部 · 断语立骨 · v%s</div>'
             '<p style="text-align:center;font-size:14px"><a href="intro.html">叙</a> · '
-            '<a href="mulu.html">五卷总目</a> · <a href="daihu.html">待补</a> · '
+            '<a href="mulu.html">三十卷总目</a> · <a href="daihu.html">待补</a> · '
             '已落 <em>%d</em> 课</p>%s<hr><div class="toc">%s</div>') % (VER, cnt, apk_block(VER), recent)
     open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8').write(
-        SHELL.format(title='润泽说 道可道之集韵', desc='二百六韵逐卷读：以韵统字，以切定声',
+        SHELL.format(title='润泽说 道可道之玉篇', desc='五百四十二部逐部读：以部统字，部首有定体',
                      canonical=SITE + '/', css=CSS, body=body,
-                     foot='润泽说 道可道之集韵 · v%s · CC BY-NC-SA 4.0' % VER))
+                     foot='润泽说 道可道之玉篇 · v%s · CC BY-NC-SA 4.0' % VER))
     print('built %d ke; version %s' % (cnt, VER))
 
 def apk_block(ver):
-    name = 'daokedao-jiyun-v%s.apk' % ver
+    name = 'daokedao-yupian-v%s.apk' % ver
     path = os.path.join(DOCS, 'dl', name)
     if not os.path.exists(path):
         return ''

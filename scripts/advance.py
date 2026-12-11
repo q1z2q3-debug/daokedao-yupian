@@ -25,7 +25,9 @@ if not any(i['no'] == no for i in d['items']):
     d['items'].append({'no': no, 'file': '%03d.md' % no, 'title': title, 'char': ch})
 json.dump(d, open('book/chapters.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-prev = json.load(open('book/%d.json' % (no - 1), encoding='utf-8'))
+import glob
+src = 'book/%d.json' % (no - 1) if os.path.exists('book/%d.json' % (no - 1)) else None
+prev = json.load(open(src, encoding='utf-8')) if src else {'items': []}
 prev['items'].append({'no': no, 'name': cname, 'char': ch, 'vol': vol})
 json.dump(prev, open('book/%d.json' % no, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
@@ -45,6 +47,8 @@ r = subprocess.run(['python3', 'scripts/mkfont.py'], check=True, capture_output=
 print(r.stdout.strip())
 subprocess.run(['git', 'add', '-A'], check=True)
 subprocess.run(['git', 'commit', '-q', '-m', '%03d %s v%s' % (no, title, nv)], check=True)
-subprocess.run(['git', 'push', '-q', 'origin', 'main'], check=True)
+r = subprocess.run(['git', 'remote', 'get-url', 'origin'], capture_output=True, text=True)
+if r.returncode == 0:
+    subprocess.run(['git', 'push', '-q', 'origin', 'main'], check=True)
 print('v' + nv, subprocess.run(['git', 'log', '--oneline', '-1'],
                               capture_output=True, text=True).stdout.strip())
