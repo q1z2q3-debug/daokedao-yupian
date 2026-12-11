@@ -250,7 +250,72 @@ def f013():
     return ''.join(s) + '</svg>'
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013}
+def f014():
+    s = [svg_open(), head('堇部之象　草与黏土，以声附部')]
+    s.append(T(170, 120, '堇', 44, INK, bold=True))
+    s.append(T(170, 165, '居隐切：草也', 12, FADE))
+    s.append(T(170, 190, '又巨巾切：黏土也', 12, FADE))
+    s.append(L(300, 100, 300, 300, 1, LINE))
+    s.append(T(430, 110, '堇为声符', 14, ZHE))
+    for i, c in enumerate(['難', '艱']):
+        s.append(T(430 + i * 90, 160, c, 30, INK))
+    s.append(T(430, 230, '难、艰，皆从堇声', 12, FADE))
+    s.append(T(430, 258, '故玉篇以声附部', 12, FADE))
+    s.append(L(120, 320, 560, 320, 1, LINE))
+    s.append(T(340, 350, '底本部名失写，据训校为堇部——以形附部之外，尚有以声附部。', 11, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f015():
+    s = [svg_open(), head('里部之象　五家为轨，十轨为里')]
+    for i in range(5):
+        s.append(R(120 + i * 62, 120, 52, 52, INK, 1))
+        s.append(T(146 + i * 62, 152, '家', 12, FADE))
+    s.append(T(300, 200, '五家为轨', 12, FADE))
+    s.append(T(160, 240, '十轨为里', 13, ZHE))
+    s.append(T(430, 150, '里', 40, ZHE, bold=True))
+    s.append(T(430, 210, '邑里也', 13, INK))
+    s.append(L(120, 300, 560, 300, 1, LINE))
+    s.append(T(340, 330, '里者，非道路之里之谓，乃五家十轨所聚之里之谓。', 11, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f016():
+    s = [svg_open(), head('田部之象　树谷曰田')]
+    s.append(R(140, 120, 160, 160, INK, 1))
+    s.append(L(220, 120, 220, 280, 1, INK))
+    s.append(L(140, 200, 300, 200, 1, INK))
+    s.append(T(220, 300, '树谷曰田：一纵一横，井之形也', 11, FADE))
+    s.append(T(400, 140, '田', 30, ZHE, bold=True))
+    s.append(T(400, 180, '土也、地也', 12, INK))
+    s.append(T(400, 206, '说文：陈也', 12, FADE))
+    s.append(T(400, 240, '畿：天子千里', 11, FADE))
+    s.append(T(400, 262, '甸：畿甸也', 11, FADE))
+    s.append(T(400, 284, '畝：步百为畝', 11, FADE))
+    s.append(L(120, 330, 560, 330, 1, LINE))
+    s.append(T(340, 356, '田部八十一字，皆言「界」「治」「量」之事：田有畔，田有畛。', 11, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+def f017():
+    s = [svg_open(), head('丠部之象　土高曰丘')]
+    s.append('<path d="M160,270 Q200,190 240,150 Q280,190 320,270" fill="none" stroke="%s" stroke-width="3"/>' % INK)
+    s.append(L(140, 270, 340, 270, 2, INK))
+    s.append(T(240, 300, '土高曰丘', 12, FADE))
+    for i, c in enumerate(['丠', '㐀', '丘']):
+        s.append(T(420, 140 + i * 56, c, 26, INK))
+    s.append(T(490, 160, '一训三形', 12, ZHE))
+    s.append(T(420, 300, '虚：大丘也，今作墟', 11, FADE))
+    s.append(L(120, 330, 560, 330, 1, LINE))
+    s.append(T(340, 356, '丘之三体并收，玉篇不以异体重出为嫌——此其宽也。', 11, INK))
+    s.append(seal())
+    return ''.join(s) + '</svg>'
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017}
 
 
 def build(n):
