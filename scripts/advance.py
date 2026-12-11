@@ -13,7 +13,7 @@ vol = sys.argv[4]; cname = sys.argv[5]; note = sys.argv[6]
 p = 'scripts/fig/grid.py'
 s = open(p, encoding='utf-8').read()
 chars_zone = s[s.index('CHARS'):]
-if (": '%s'" % ch) not in chars_zone:
+if (('%d:' % no) not in chars_zone):
     idx = s.index('}', s.index('CHARS'))
     s = s[:idx] + ", %d: '%s'" % (no, ch) + s[idx:]
     open(p, 'w', encoding='utf-8').write(s)
