@@ -13,8 +13,8 @@
 
 ## 首发（2026-12-13）
 
-- 安卓离线包：v0.1.558，62,619,756 B（59.7 MB），包名 `com.runze.daokedaoyupian`，versionCode 1558，label「道可道之玉篇」，runze-release 签名（ab46bead），零权限、断网可读。
-- 下载：<https://q1z2q3-debug.github.io/daokedao-yupian/dl/daokedao-yupian-v0.1.558.apk>（Release 同件：`apk-v0.1.558`，SHA-256 `ad159521…`）。
+- 安卓离线包：v0.1.559，31,658,092 B（30.2 MB；包内 fig1 降至 1000px、q85，站上原图不动），包名 `com.runze.daokedaoyupian`，versionCode 1559，label「道可道之玉篇」，runze-release 签名（ab46bead），零权限、断网可读。
+- 下载：<https://q1z2q3-debug.github.io/daokedao-yupian/dl/daokedao-yupian-v0.1.559.apk>（Release 同件：`apk-v0.1.559`，SHA-256 `3deebfe7…`）。
 
 ## 卷五（十部讫，凡七百八十八字）
 

@@ -3,8 +3,8 @@
   "out": "daokedao-yupian",
   "package": "com.runze.daokedaoyupian",
   "app_name": "道可道之玉篇",
-  "version_code": 1558,
-  "version_name": "0.1.558",
+  "version_code": 1559,
+  "version_name": "0.1.559",
   "docs": "docs",
   "entry": "index.html",
   "copy_files": [
@@ -57,5 +57,12 @@
         2
       ]
     }
-  }
+  },
+  "downscale_images": [
+    {
+      "dir": "assets/fig1",
+      "max_width": 1000,
+      "quality": 85
+    }
+  ]
 }

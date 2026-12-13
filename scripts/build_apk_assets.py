@@ -135,6 +135,37 @@ def embed_fonts(cfg):
     return len(text), made
 
 
+def downscale_images(cfg):
+    """按 downscale_images 配置在包内降采样/重编码图片；站上原图不动。
+    形如 [{"dir": "assets/fig1", "max_width": 1000, "quality": 85}]"""
+    items = cfg.get('downscale_images') or []
+    if not items:
+        return 0, 0
+    from PIL import Image
+    n, before, after = 0, 0, 0
+    assets = cfg['_assets']
+    for it in items:
+        d = os.path.join(assets, it['dir'])
+        if not os.path.isdir(d):
+            continue
+        w_max = it.get('max_width', 1000)
+        q = it.get('quality', 85)
+        for f in sorted(os.listdir(d)):
+            if not f.lower().endswith(('.jpg', '.jpeg')):
+                continue
+            path = os.path.join(d, f)
+            before += os.path.getsize(path)
+            im = Image.open(path).convert('RGB')
+            if im.width > w_max:
+                im = im.resize((w_max, round(im.height * w_max / im.width)), Image.LANCZOS)
+            tmp = path + '.tmp.jpg'
+            im.save(tmp, 'JPEG', quality=q, optimize=True, progressive=True)
+            os.replace(tmp, path)
+            after += os.path.getsize(path)
+            n += 1
+    return n, (before - after) / 1048576
+
+
 def copy_tree(src, dst, skip):
     if os.path.isdir(dst):
         shutil.rmtree(dst)
@@ -181,6 +212,10 @@ def main():
                         shutil.copy2(src, dst)
                         copied.add(rel)
         print('补拷引用 %d 件' % len(copied))
+
+    dn, dmb = downscale_images(cfg)
+    if dn:
+        print('图降采样 %d 张，省 %.1f MB' % (dn, dmb))
 
     n_links = 0
     for dirpath, _, files in os.walk(assets):
