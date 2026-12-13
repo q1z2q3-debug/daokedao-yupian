@@ -1,0 +1,61 @@
+{
+  "slug": "yupian",
+  "out": "daokedao-yupian",
+  "package": "com.runze.daokedaoyupian",
+  "app_name": "道可道之玉篇",
+  "version_code": 1557,
+  "version_name": "0.1.557",
+  "docs": "docs",
+  "entry": "index.html",
+  "copy_files": [
+    "index.html",
+    "intro.html",
+    "mulu.html",
+    "daihu.html"
+  ],
+  "copy_dirs": [
+    [
+      "k",
+      []
+    ],
+    [
+      "assets",
+      []
+    ]
+  ],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-yupian/",
+    "https://q1z2q3-debug.github.io/daokedao-yupian",
+    "/daokedao-yupian/"
+  ],
+  "bare_index_fix": true,
+  "strip_blocks": [
+    [
+      "<!-- apk-dl:start -->",
+      "<!-- apk-dl:end -->"
+    ]
+  ],
+  "strip_hrefs": [
+    "sitemap.xml",
+    "robots.txt",
+    "manifest.webmanifest",
+    "og.png",
+    "apple-touch-icon.png"
+  ],
+  "strip_link_regex": [
+    "fonts/css2"
+  ],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+        2
+      ],
+      "700": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+        2
+      ]
+    }
+  }
+}

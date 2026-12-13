@@ -1,4 +1,8 @@
-docs/dl/*.apk
+!docs/dl/*.apk
 *.pyc
 __pycache__/
-dist/
+dist/apk-*/app/src/main/assets/
+dist/apk-*/build/
+dist/*.apk
+dist/*.idsig
+
