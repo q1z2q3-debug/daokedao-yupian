@@ -6879,7 +6879,6 @@ def f506():
     main.append(T(410, 148, '假而轉', 10, FADE))
     main.append(T(410, 180, '从反仄', 10, FADE))
     main.append(T(410, 212, '奿義闕', 10, FADE))
-    main.append(T(410, 244, '四字之部', 10, FADE))
     main.append(T(410, 236, '反仄为丸，是丸', 11, ZHE))
     return _std('第506課之象', main, 0, 0, 0,
                 '反仄为丸，是丸', '反仄为丸，是丸')
@@ -6894,7 +6893,6 @@ def f507():
     main.append(T(410, 148, '一縱一橫', 10, FADE))
     main.append(T(410, 180, '四方中央', 10, FADE))
     main.append(T(410, 212, '卄二十并', 10, FADE))
-    main.append(T(410, 244, '千十百', 10, FADE))
     main.append(T(410, 236, '四方中央，是十', 11, ZHE))
     return _std('第507課之象', main, 0, 0, 0,
                 '四方中央，是十', '四方中央，是十')
@@ -6909,7 +6907,6 @@ def f508():
     main.append(T(410, 148, '三豎相并', 10, FADE))
     main.append(T(410, 180, '卌四十也', 10, FADE))
     main.append(T(410, 212, '世三十年', 10, FADE))
-    main.append(T(410, 244, '三字之部', 10, FADE))
     main.append(T(410, 236, '三豎相并，是卅', 11, ZHE))
     return _std('第508課之象', main, 0, 0, 0,
                 '三豎相并，是卅', '三豎相并，是卅')
@@ -6924,7 +6921,6 @@ def f509():
     main.append(T(410, 148, '三古之分', 10, FADE))
     main.append(T(410, 180, '人始也', 10, FADE))
     main.append(T(410, 212, '十口相傳', 10, FADE))
-    main.append(T(410, 244, '嘏為大福', 10, FADE))
     main.append(T(410, 236, '十口相传，是古', 11, ZHE))
     return _std('第509課之象', main, 0, 0, 0,
                 '十口相传，是古', '十口相传，是古')
@@ -6939,7 +6935,6 @@ def f510():
     main.append(T(410, 148, '从又从一', 10, FADE))
     main.append(T(410, 180, '六寸簿', 10, FADE))
     main.append(T(410, 212, '尉武官稱', 10, FADE))
-    main.append(T(410, 244, '寺司也', 10, FADE))
     main.append(T(410, 236, '手下一指，是寸', 11, ZHE))
     return _std('第510課之象', main, 0, 0, 0,
                 '手下一指，是寸', '手下一指，是寸')
@@ -6954,7 +6949,6 @@ def f511():
     main.append(T(410, 148, '丈夫也', 10, FADE))
     main.append(T(410, 180, '从又持十', 10, FADE))
     main.append(T(410, 212, '扶之為姓', 10, FADE))
-    main.append(T(410, 244, '杖橫首', 10, FADE))
     main.append(T(410, 236, '手持十尺，是丈', 11, ZHE))
     return _std('第511課之象', main, 0, 0, 0,
                 '手持十尺，是丈', '手持十尺，是丈')
@@ -6969,7 +6963,6 @@ def f512():
     main.append(T(410, 148, '兩百相并', 10, FADE))
     main.append(T(410, 180, '又音逼', 10, FADE))
     main.append(T(410, 212, '奭為盛皃', 10, FADE))
-    main.append(T(410, 244, '召公之名', 10, FADE))
     main.append(T(410, 236, '两百相并，是皕', 11, ZHE))
     return _std('第512課之象', main, 0, 0, 0,
                 '两百相并，是皕', '两百相并，是皕')
@@ -6984,7 +6977,6 @@ def f513():
     main.append(T(410, 148, '閼逢歲名', 10, FADE))
     main.append(T(410, 180, '甲胄之甲', 10, FADE))
     main.append(T(410, 212, '相著也', 10, FADE))
-    main.append(T(410, 244, '瑇為甲殼', 10, FADE))
     main.append(T(410, 236, '十干之首，是甲', 11, ZHE))
     return _std('第513課之象', main, 0, 0, 0,
                 '十干之首，是甲', '十干之首，是甲')
@@ -6999,7 +6991,6 @@ def f514():
     main.append(T(410, 148, '栴蒙歲名', 10, FADE))
     main.append(T(410, 180, '屈曲如鉤', 10, FADE))
     main.append(T(410, 212, '亂從乙', 10, FADE))
-    main.append(T(410, 244, '乾竭燥也', 10, FADE))
     main.append(T(410, 236, '屈曲如钩，是乙', 11, ZHE))
     return _std('第514課之象', main, 0, 0, 0,
                 '屈曲如钩，是乙', '屈曲如钩，是乙')
@@ -7014,7 +7005,6 @@ def f515():
     main.append(T(410, 148, '柔兆歲名', 10, FADE))
     main.append(T(410, 180, '又光明也', 10, FADE))
     main.append(T(410, 212, '位南屬火', 10, FADE))
-    main.append(T(410, 244, '一字成部', 10, FADE))
     main.append(T(410, 236, '炳然光明，是丙', 11, ZHE))
     return _std('第515課之象', main, 0, 0, 0,
                 '炳然光明，是丙', '炳然光明，是丙')
@@ -7029,7 +7019,6 @@ def f516():
     main.append(T(410, 148, '強圉歲名', 10, FADE))
     main.append(T(410, 180, '丁丁伐木', 10, FADE))
     main.append(T(410, 212, '象釘之形', 10, FADE))
-    main.append(T(410, 244, '二字之部', 10, FADE))
     main.append(T(410, 236, '丁丁伐木，是丁', 11, ZHE))
     return _std('第516課之象', main, 0, 0, 0,
                 '丁丁伐木，是丁', '丁丁伐木，是丁')
@@ -7044,7 +7033,6 @@ def f517():
     main.append(T(410, 148, '著雍歲名', 10, FADE))
     main.append(T(410, 180, '象斧鉞', 10, FADE))
     main.append(T(410, 212, '成為畢就', 10, FADE))
-    main.append(T(410, 244, '三字之部', 10, FADE))
     main.append(T(410, 236, '草木茂盛，是戊', 11, ZHE))
     return _std('第517課之象', main, 0, 0, 0,
                 '草木茂盛，是戊', '草木茂盛，是戊')
@@ -7060,7 +7048,6 @@ def f518():
     main.append(T(410, 148, '屠維歲名', 10, FADE))
     main.append(T(410, 180, '屈曲如鉤', 10, FADE))
     main.append(T(410, 212, '㠱長跪', 10, FADE))
-    main.append(T(410, 244, '巹合卺', 10, FADE))
     main.append(T(410, 236, '屈曲及身，是己', 11, ZHE))
     return _std('第518課之象', main, 0, 0, 0,
                 '屈曲及身，是己', '屈曲及身，是己')
@@ -7075,7 +7062,6 @@ def f519():
     main.append(T(410, 148, '巴蛇吞象', 10, FADE))
     main.append(T(410, 180, '服之無病', 10, FADE))
     main.append(T(410, 212, '象蛇盤曲', 10, FADE))
-    main.append(T(410, 244, '巴之族', 10, FADE))
     main.append(T(410, 236, '巴蛇盘曲，是巴', 11, ZHE))
     return _std('第519課之象', main, 0, 0, 0,
                 '巴蛇盘曲，是巴', '巴蛇盘曲，是巴')
@@ -7090,7 +7076,6 @@ def f520():
     main.append(T(410, 148, '上章歲名', 10, FADE))
     main.append(T(410, 180, '位西秋實', 10, FADE))
     main.append(T(410, 212, '象器有耳', 10, FADE))
-    main.append(T(410, 244, '一字成部', 10, FADE))
     main.append(T(410, 236, '庚犹更也，是庚', 11, ZHE))
     return _std('第520課之象', main, 0, 0, 0,
                 '庚犹更也，是庚', '庚犹更也，是庚')
@@ -7105,7 +7090,6 @@ def f521():
     main.append(T(410, 148, '重光歲名', 10, FADE))
     main.append(T(410, 180, '象刑刀', 10, FADE))
     main.append(T(410, 212, '辠今作罪', 10, FADE))
-    main.append(T(410, 244, '辭理獄訟', 10, FADE))
     main.append(T(410, 236, '刑刀之象，是辛', 11, ZHE))
     return _std('第521課之象', main, 0, 0, 0,
                 '刑刀之象，是辛', '刑刀之象，是辛')
@@ -7120,7 +7104,6 @@ def f522():
     main.append(T(410, 148, '兩辛相并', 10, FADE))
     main.append(T(410, 180, '辯以言正', 10, FADE))
     main.append(T(410, 212, '㸤革中絕', 10, FADE))
-    main.append(T(410, 244, '辯辨之別', 10, FADE))
     main.append(T(410, 236, '两辛相讼，是辡', 11, ZHE))
     return _std('第522課之象', main, 0, 0, 0,
                 '两辛相讼，是辡', '两辛相讼，是辡')
@@ -7135,7 +7118,6 @@ def f523():
     main.append(T(410, 148, '部頭失形', 10, FADE))
     main.append(T(410, 180, '妾從愆', 10, FADE))
     main.append(T(410, 212, '童為罪奴', 10, FADE))
-    main.append(T(410, 244, '古今義變', 10, FADE))
     main.append(T(410, 236, '心之过失，是愆', 11, ZHE))
     return _std('第523課之象', main, 0, 0, 0,
                 '心之过失，是愆', '心之过失，是愆')
@@ -7150,7 +7132,6 @@ def f524():
     main.append(T(410, 148, '賊民多累', 10, FADE))
     main.append(T(410, 180, '从舛从木', 10, FADE))
     main.append(T(410, 212, '磔張也', 10, FADE))
-    main.append(T(410, 244, '椉為乘古', 10, FADE))
     main.append(T(410, 236, '两足踏木，是桀', 11, ZHE))
     return _std('第524課之象', main, 0, 0, 0,
                 '两足踏木，是桀', '两足踏木，是桀')
@@ -7165,7 +7146,6 @@ def f525():
     main.append(T(410, 148, '位北陽生', 10, FADE))
     main.append(T(410, 180, '象人懷妊', 10, FADE))
     main.append(T(410, 212, '妊任之族', 10, FADE))
-    main.append(T(410, 244, '一字成部', 10, FADE))
     main.append(T(410, 236, '怀妊之形，是壬', 11, ZHE))
     return _std('第525課之象', main, 0, 0, 0,
                 '怀妊之形，是壬', '怀妊之形，是壬')
@@ -7180,7 +7160,6 @@ def f526():
     main.append(T(410, 148, '可揆度也', 10, FADE))
     main.append(T(410, 180, '水入地中', 10, FADE))
     main.append(T(410, 212, '十干之終', 10, FADE))
-    main.append(T(410, 244, '一體三形', 10, FADE))
     main.append(T(410, 236, '水入地中，是癸', 11, ZHE))
     return _std('第526課之象', main, 0, 0, 0,
                 '水入地中，是癸', '水入地中，是癸')
@@ -7195,7 +7174,6 @@ def f527():
     main.append(T(410, 148, '字養生也', 10, FADE))
     main.append(T(410, 180, '孕含實也', 10, FADE))
     main.append(T(410, 212, '孝善事親', 10, FADE))
-    main.append(T(410, 244, '四十字大部', 10, FADE))
     main.append(T(410, 236, '襁褓之形，是子', 11, ZHE))
     return _std('第527課之象', main, 0, 0, 0,
                 '襁褓之形，是子', '襁褓之形，是子')
@@ -7210,7 +7188,6 @@ def f528():
     main.append(T(410, 148, '从子無臂', 10, FADE))
     main.append(T(410, 180, '懸物皃', 10, FADE))
     main.append(T(410, 212, '孑無左臂', 10, FADE))
-    main.append(T(410, 244, '四字之部', 10, FADE))
     main.append(T(410, 236, '子而无臂，是了', 11, ZHE))
     return _std('第528課之象', main, 0, 0, 0,
                 '子而无臂，是了', '子而无臂，是了')
@@ -7225,7 +7202,6 @@ def f529():
     main.append(T(410, 148, '孤鬼也', 10, FADE))
     main.append(T(410, 180, '三子相疊', 10, FADE))
     main.append(T(410, 212, '孱為愞弱', 10, FADE))
-    main.append(T(410, 244, '孴為衆多', 10, FADE))
     main.append(T(410, 236, '三子相叠，是孨', 11, ZHE))
     return _std('第529課之象', main, 0, 0, 0,
                 '三子相叠，是孨', '三子相叠，是孨')
@@ -7241,7 +7217,6 @@ def f530():
     main.append(T(410, 148, '犬出穴中', 10, FADE))
     main.append(T(410, 180, '育為生育', 10, FADE))
     main.append(T(410, 212, '疏為疏闊', 10, FADE))
-    main.append(T(410, 244, '部頭古形', 10, FADE))
     main.append(T(410, 236, '犬出穴中，是突', 11, ZHE))
     return _std('第530課之象', main, 0, 0, 0,
                 '犬出穴中，是突', '犬出穴中，是突')
@@ -7256,7 +7231,6 @@ def f531():
     main.append(T(410, 148, '地支之二', 10, FADE))
     main.append(T(410, 180, '羞進熟食', 10, FADE))
     main.append(T(410, 212, '羞為恥', 10, FADE))
-    main.append(T(410, 244, '部字多泐', 10, FADE))
     main.append(T(410, 236, '系纽为丑，是丑', 11, ZHE))
     return _std('第531課之象', main, 0, 0, 0,
                 '系纽为丑，是丑', '系纽为丑，是丑')
@@ -7271,7 +7245,6 @@ def f532():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之寅，是寅', 11, ZHE))
     return _std('第532課之象', main, 0, 0, 0,
                 '存目之寅，是寅', '存目之寅，是寅')
@@ -7286,7 +7259,6 @@ def f533():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之卯，是卯', 11, ZHE))
     return _std('第533課之象', main, 0, 0, 0,
                 '存目之卯，是卯', '存目之卯，是卯')
@@ -7301,7 +7273,6 @@ def f534():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之辰，是辰', 11, ZHE))
     return _std('第534課之象', main, 0, 0, 0,
                 '存目之辰，是辰', '存目之辰，是辰')
@@ -7316,7 +7287,6 @@ def f535():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之巳，是巳', 11, ZHE))
     return _std('第535課之象', main, 0, 0, 0,
                 '存目之巳，是巳', '存目之巳，是巳')
@@ -7331,7 +7301,6 @@ def f536():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之午，是午', 11, ZHE))
     return _std('第536課之象', main, 0, 0, 0,
                 '存目之午，是午', '存目之午，是午')
@@ -7346,7 +7315,6 @@ def f537():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之未，是未', 11, ZHE))
     return _std('第537課之象', main, 0, 0, 0,
                 '存目之未，是未', '存目之未，是未')
@@ -7361,7 +7329,6 @@ def f538():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '辰名', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之申，是申', 11, ZHE))
     return _std('第538課之象', main, 0, 0, 0,
                 '存目之申，是申', '存目之申，是申')
@@ -7376,7 +7343,6 @@ def f539():
     main.append(T(410, 148, '象酒器', 10, FADE))
     main.append(T(410, 180, '醴為甜酒', 10, FADE))
     main.append(T(410, 212, '醇不澆', 10, FADE))
-    main.append(T(410, 244, '醉而有度', 10, FADE))
     main.append(T(410, 236, '酒器之形，是酉', 11, ZHE))
     return _std('第539課之象', main, 0, 0, 0,
                 '酒器之形，是酉', '酒器之形，是酉')
@@ -7391,7 +7357,6 @@ def f540():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '酉部之長', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之酋，是酋', 11, ZHE))
     return _std('第540課之象', main, 0, 0, 0,
                 '存目之酋，是酋', '存目之酋，是酋')
@@ -7406,7 +7371,6 @@ def f541():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '地支十一', 10, FADE))
     main.append(T(410, 212, '脫葉之例', 10, FADE))
-    main.append(T(410, 244, '待補', 10, FADE))
     main.append(T(410, 236, '存目之戌，是戌', 11, ZHE))
     return _std('第541課之象', main, 0, 0, 0,
                 '存目之戌，是戌', '存目之戌，是戌')
@@ -7421,7 +7385,6 @@ def f542():
     main.append(T(410, 148, '依緫目存', 10, FADE))
     main.append(T(410, 180, '地支十二', 10, FADE))
     main.append(T(410, 212, '全書之終', 10, FADE))
-    main.append(T(410, 244, '三十卷訖', 10, FADE))
     main.append(T(410, 236, '存目之亥，是亥', 11, ZHE))
     return _std('第542課之象', main, 0, 0, 0,
                 '存目之亥，是亥', '存目之亥，是亥')
